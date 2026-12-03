@@ -41,6 +41,7 @@ class Chassis(DeviceBase, MotorBase):
         public_api_types_pb2.RobotType.RtArk2Lr1,
         public_api_types_pb2.RobotType.RtMaverOgH1,
         public_api_types_pb2.RobotType.RtMaverL4H2,
+        public_api_types_pb2.RobotType.RtArk2Zl1,
     ]
 
     def __init__(self,
